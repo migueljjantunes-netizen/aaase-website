@@ -1,0 +1,35 @@
+# Exemplo - Relatório de Atividades 2024
+
+## AAASE - Associação dos Antigos Alunos Salesianos do Estoril
+
+### Relatório de Atividades
+**Ano: 2024**
+
+Este é um ficheiro de exemplo que demonstra como os PDFs devem ser organizados na estrutura de pastas.
+
+**Pasta de destino:** `/public/pdfs/relatorios/`
+**Nome do ficheiro:** `relatorio-atividades-2024.pdf`
+
+---
+
+### Instruções para adicionar PDFs reais:
+
+1. Substitua este ficheiro por um PDF real
+2. Mantenha o nome do ficheiro consistente com o código
+3. Certifique-se de que o ficheiro está na pasta correta
+
+### Estrutura recomendada para cada relatório:
+
+- Capa com logo da AAASE
+- Índice
+- Introdução
+- Atividades realizadas durante o ano
+- Participantes e beneficiários
+- Resultados alcançados
+- Perspectivas futuras
+- Anexos (se necessário)
+
+---
+
+**Nota:** Este é apenas um ficheiro de demonstração em formato texto.
+Em produção, deve ser substituído por um PDF real.
